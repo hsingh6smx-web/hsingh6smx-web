@@ -6,6 +6,6 @@ Estic aprenent:
 - Eines tecnològiques
 - 
 My LinkedIn:
-https://www.linkedin.com/in/YOURPROFILE
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=hsingh6smx-web)
+www.linkedin.com/in/harpreet-singh-873ba63b3
+
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=hsingh6smx-web&show_icons=true)
